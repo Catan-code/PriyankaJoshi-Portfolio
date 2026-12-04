@@ -2,7 +2,6 @@
 
 **I design medical devices and build the tests that prove they work.**
 
-Biomedical engineer in Ann Arbor, Michigan. I work on nasal light-delivery devices, heart valve delivery prototypes, and the lab setups that test them.
 
 [Email me](mailto:priyanka.joshi2499@gmail.com?subject=Hello%20from%20your%20portfolio) | [LinkedIn](https://www.linkedin.com/in/priyajo) | [Download my resume](Priyanka_Joshi_Resume.pdf)
 
