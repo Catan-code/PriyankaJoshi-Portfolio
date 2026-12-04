@@ -14,7 +14,7 @@ Biomedical engineer in Ann Arbor, Michigan. I work on nasal light-delivery devic
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="#nasal-light-delivery-device"><img src="assets/thumbs/nasal.jpg" alt="Nasal light-delivery device"><br><b>Nasal light-delivery device</b></a><br>Laser light, real anatomy</td>
+<td width="33%" align="center"><a href="#nasal-light-delivery-device"><img src="nasal.jpg" alt="Nasal light-delivery device"><br><b>Nasal light-delivery device</b></a><br>Laser light, real anatomy</td>
 <td width="33%" align="center"><a href="#heart-valve-delivery-prototypes"><img src="assets/thumbs/tavr.jpg" alt="Heart valve delivery prototypes"><br><b>Heart valve delivery prototypes</b></a><br>20+ prototypes</td>
 <td width="33%" align="center"><a href="#anatomy-you-can-hold"><img src="assets/thumbs/models.jpg" alt="Anatomy you can hold"><br><b>Anatomy you can hold</b></a><br>Models from cadaver scans</td>
 </tr>
