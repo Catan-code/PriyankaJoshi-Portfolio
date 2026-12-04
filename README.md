@@ -4,7 +4,7 @@
 
 Biomedical engineer in Ann Arbor, Michigan. I work on nasal light-delivery devices, heart valve delivery prototypes, and the lab setups that test them.
 
-[Email me](mailto:priyanka.joshi2499@gmail.com?subject=Hello%20from%20your%20portfolio) | [LinkedIn](https://www.linkedin.com/in/priyajo) | [Download my resume](resume/Priyanka_Joshi_Resume.pdf)
+[Email me](mailto:priyanka.joshi2499@gmail.com?subject=Hello%20from%20your%20portfolio) | [LinkedIn](https://www.linkedin.com/in/priyajo) | [Download my resume](Priyanka_Joshi_Resume.pdf)
 
 ---
 
@@ -15,8 +15,8 @@ Biomedical engineer in Ann Arbor, Michigan. I work on nasal light-delivery devic
 <table>
 <tr>
 <td width="33%" align="center"><a href="#nasal-light-delivery-device"><img src="nasal.jpg" alt="Nasal light-delivery device"><br><b>Nasal light-delivery device</b></a><br>Laser light, real anatomy</td>
-<td width="33%" align="center"><a href="#heart-valve-delivery-prototypes"><img src="assets/thumbs/tavr.jpg" alt="Heart valve delivery prototypes"><br><b>Heart valve delivery prototypes</b></a><br>20+ prototypes</td>
-<td width="33%" align="center"><a href="#anatomy-you-can-hold"><img src="assets/thumbs/models.jpg" alt="Anatomy you can hold"><br><b>Anatomy you can hold</b></a><br>Models from cadaver scans</td>
+<td width="33%" align="center"><a href="#heart-valve-delivery-prototypes"><img src="tavr.jpg" alt="Heart valve delivery prototypes"><br><b>Heart valve delivery prototypes</b></a><br>20+ prototypes</td>
+<td width="33%" align="center"><a href="#anatomy-you-can-hold"><img src="models.jpg" alt="Anatomy you can hold"><br><b>Anatomy you can hold</b></a><br>Models from cadaver scans</td>
 </tr>
 </table>
 
@@ -24,10 +24,10 @@ Biomedical engineer in Ann Arbor, Michigan. I work on nasal light-delivery devic
 
 <table>
 <tr>
-<td width="25%" align="center"><a href="#smart-coffee-machine"><img src="assets/thumbs/coffee.jpg" alt="Smart coffee machine"><br><b>Smart coffee machine</b></a></td>
-<td width="25%" align="center"><a href="#algae-photobioreactor"><img src="assets/thumbs/pbr.jpg" alt="Algae photobioreactor"><br><b>Algae photobioreactor</b></a></td>
-<td width="25%" align="center"><a href="#egg-grabbing-robot"><img src="assets/thumbs/robot.jpg" alt="Egg-grabbing robot"><br><b>Egg-grabbing robot</b></a></td>
-<td width="25%" align="center"><a href="#making-the-parts-myself"><img src="assets/thumbs/fab.jpg" alt="Waterjet, laser-cut, and thermoformed parts"><br><b>Making the parts myself</b></a></td>
+<td width="25%" align="center"><a href="#smart-coffee-machine"><img src="coffee.jpg" alt="Smart coffee machine"><br><b>Smart coffee machine</b></a></td>
+<td width="25%" align="center"><a href="#algae-photobioreactor"><img src="pbr.jpg" alt="Algae photobioreactor"><br><b>Algae photobioreactor</b></a></td>
+<td width="25%" align="center"><a href="#egg-grabbing-robot"><img src="robot.jpg" alt="Egg-grabbing robot"><br><b>Egg-grabbing robot</b></a></td>
+<td width="25%" align="center"><a href="#making-the-parts-myself"><img src="fab.jpg" alt="Waterjet, laser-cut, and thermoformed parts"><br><b>Making the parts myself</b></a></td>
 </tr>
 </table>
 
@@ -41,13 +41,13 @@ Can a small stent guide laser light deep into the nasal cavity and still fit a r
 
 I designed in SolidWorks around cadaver scans and printed every version into a nasal model to check its fit. Clinician feedback went into each revision.
 
-<img src="assets/images/nasal-fit-tests.jpg" alt="Blurred collage of stents inside printed nasal models" width="100%">
+<img src="nasal-fit-tests.jpg" alt="Blurred collage of stents inside printed nasal models" width="100%">
 
 *Stent fit checks in printed nasal models. The design is confidential, so these images are blurred.*
 
 Once the fit worked, I moved to the bench. I built and calibrated a laser setup and measured optical power through porcine brain, human cadaver, and rat brain tissue, following Class 3–4 laser safety practice. Monte Carlo simulations helped predict how the photons would travel.
 
-<img src="assets/images/laser-setup.jpg" alt="Laser experiment setup with an optical fiber, adjustable mounts, and a sample" width="50%">
+<img src="laser-setup.jpg" alt="Laser experiment setup with an optical fiber, adjustable mounts, and a sample" width="50%">
 
 *Laser experiment setup.*
 
@@ -67,8 +67,8 @@ Transcatheter aortic valve systems are small and unforgiving, and they are hard 
 
 <table>
 <tr>
-<td width="50%"><img src="assets/images/valve-model.jpg" alt="3D printed aortic valve model"><br><i>3D printed aortic valve model</i></td>
-<td width="50%"><img src="assets/images/valve-bench.jpg" alt="Heart model on a bench beside wire loops, pliers, and tubing"><br><i>Valve prototyping at the bench</i></td>
+<td width="50%"><img src="valve-model.jpg" alt="3D printed aortic valve model"><br><i>3D printed aortic valve model</i></td>
+<td width="50%"><img src="valve-bench.jpg" alt="Heart model on a bench beside wire loops, pliers, and tubing"><br><i>Valve prototyping at the bench</i></td>
 </tr>
 </table>
 
@@ -76,8 +76,8 @@ I used mechanical testing to tune stent geometry, materials, and tolerances, and
 
 <table>
 <tr>
-<td width="50%"><img src="assets/images/stent-cad-1.jpg" alt="CAD view of a hexagonal lattice stent"><br><i>Stent lattice design in CAD</i></td>
-<td width="50%"><img src="assets/images/stent-cad-2.jpg" alt="CAD cross-section of a lattice stent"><br><i>Stent sections and dimensions in CAD</i></td>
+<td width="50%"><img src="stent-cad-1.jpg" alt="CAD view of a hexagonal lattice stent"><br><i>Stent lattice design in CAD</i></td>
+<td width="50%"><img src="stent-cad-2.jpg" alt="CAD cross-section of a lattice stent"><br><i>Stent sections and dimensions in CAD</i></td>
 </tr>
 </table>
 
@@ -93,13 +93,13 @@ I used mechanical testing to tune stent geometry, materials, and tolerances, and
 
 Before a device goes near a patient, you need to see how it fits. I turned CT and MRI scans of cadaver anatomy into 3D models, separating bone from the nasal structures.
 
-<img src="assets/images/ct-segmentation.jpg" alt="CT segmentation of the skull and nasal cavity in 3D Slicer" width="70%">
+<img src="ct-segmentation.jpg" alt="CT segmentation of the skull and nasal cavity in 3D Slicer" width="70%">
 
 *CT segmentation in 3D Slicer.*
 
 From that anatomy I designed nasal stents in SolidWorks, printed models in clear and gray resin, and tested the stents on cadaver heads to check fit. After each round I made changes.
 
-<img src="assets/images/skull-models.jpg" alt="Clear resin skull model next to a gray nasal cavity model" width="50%">
+<img src="skull-models.jpg" alt="Clear resin skull model next to a gray nasal cavity model" width="50%">
 
 *Printed skull (clear) and nasal cavity (gray) models.*
 
@@ -117,11 +117,11 @@ The idea: a cup with built-in circuits that analyze your saliva, and a machine t
 
 I designed the machine in CAD, including the internal layout, the brew area, and a removable water tank with a lid. I also managed the bill of materials so the design could move toward being built.
 
-<img src="assets/images/coffee-cad.jpg" alt="Transparent CAD view of a coffee machine with a cup under the brew head" width="70%">
+<img src="coffee-cad.jpg" alt="Transparent CAD view of a coffee machine with a cup under the brew head" width="70%">
 
 *Machine layout in CAD.*
 
-<img src="assets/images/water-tank.gif" alt="Animation of the water tank and lid" width="60%">
+<img src="water-tank.gif" alt="Animation of the water tank and lid" width="60%">
 
 *Water tank and lid.*
 
@@ -137,7 +137,7 @@ I designed the machine in CAD, including the internal layout, the brew area, and
 
 Algae output depends on how much surface area and light the culture gets. I designed vertical columns to increase both, then set up tubing to move culture liquid between a flask and the columns, managing flow and pressure. LED lighting runs alongside.
 
-<img src="assets/images/photobioreactor.gif" alt="The working photobioreactor" width="25%">
+<img src="photobioreactor.gif" alt="The working photobioreactor" width="25%">
 
 *The working reactor.*
 
@@ -153,7 +153,7 @@ Algae output depends on how much surface area and light the culture gets. I desi
 
 The competition scored robots on collecting eggs from straw. I designed and modeled the grabbing arm, mounted it on the robot, wired the servo motors to an Arduino, and soldered the connections so everything worked together.
 
-<img src="assets/images/robot.jpg" alt="Robot with mecanum wheels and a gripper arm" width="40%">
+<img src="robot.jpg" alt="Robot with mecanum wheels and a gripper arm" width="40%">
 
 > **Result:** The robot ran in the competition arena.
 
@@ -167,7 +167,7 @@ The competition scored robots on collecting eggs from straw. I designed and mode
 
 I like to build what I design, because the machine teaches you things CAD doesn't. I cut a wrench on the WAZER waterjet, laser-cut a BME ruler and hole gauge, and thermoformed a plastic part over a molded form.
 
-<img src="assets/images/fabrication.jpg" alt="Thermoformed model, laser-cut ruler and gauge, and a waterjet-cut wrench" width="70%">
+<img src="fabrication.jpg" alt="Thermoformed model, laser-cut ruler and gauge, and a waterjet-cut wrench" width="70%">
 
 > **Result:** Working with these processes taught me to design for how a part will actually be made.
 
@@ -198,4 +198,4 @@ I'm open to roles on medical device teams. Email is the quickest way to reach me
 
 - **Email:** [priyanka.joshi2499@gmail.com](mailto:priyanka.joshi2499@gmail.com?subject=Hello%20from%20your%20portfolio)
 - **LinkedIn:** [linkedin.com/in/priyajo](https://www.linkedin.com/in/priyajo)
-- **Resume:** [Download (PDF)](resume/Priyanka_Joshi_Resume.pdf)
+- **Resume:** [Download (PDF)](Priyanka_Joshi_Resume.pdf)
